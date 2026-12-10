@@ -1,0 +1,256 @@
+
+<div class="portada">
+  <div class="portada-contenido">
+
+    <div class="portada-texto">
+      <span class="portada-etiqueta">
+        ARTISTA MUSICAL
+      </span>
+
+      <h1>
+        Adolfo Jiménez
+      </h1>
+
+      <h2>
+        La música es mi forma de expresarme.
+      </h2>
+
+      <p>
+        Bienvenido a mi espacio musical. Aquí podrás descubrir
+        mi música, conocer mis próximos proyectos y acompañarme
+        en cada concierto y nueva experiencia.
+      </p>
+
+      <div class="portada-botones">
+        <a href="#plataformas" class="btn-principal">
+          <span>♫</span> Escuchar música
+        </a>
+
+        <a href="#galeria" class="btn-secundario">
+          Descubrir mi mundo
+        </a>
+      </div>
+
+      <span class="portada-nota">
+        Presentación provisional · Contenido pendiente de confirmar
+      </span>
+    </div>
+
+    <div class="portada-imagen">
+      <img
+        src="/src/assets/imagenes/artista-portada.webp"
+        alt="Fotografía promocional del artista"
+        fetchpriority="high"
+      />
+
+      <div class="imagen-etiqueta">
+        <span>01 / ARTISTA</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="portada-pie">
+    <span>DESCUBRE MI MÚSICA</span>
+    <span class="linea"></span>
+    <span>BIENVENIDO</span>
+  </div>
+</div>
+
+<style>
+  .portada {
+    position: relative;
+    min-height: 85vh;
+    padding: 70px 8% 35px;
+    box-sizing: border-box;
+    background: #101010;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .portada-contenido {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+    max-width: 1400px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .portada-etiqueta {
+    color: #ffc66d;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+  }
+
+  .portada-texto h1 {
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 1;
+    margin: 25px 0;
+    overflow-wrap: anywhere;
+  }
+
+  .portada-texto h2 {
+    color: #ffc66d;
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  .portada-texto p {
+    color: #aaa;
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 520px;
+  }
+
+  .portada-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+  }
+
+  .btn-principal,
+  .btn-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .btn-principal {
+    background: #ffc66d;
+    color: #000;
+  }
+
+  .btn-principal:hover {
+    background: #ffc66d;
+    transform: translateY(-3px);
+  }
+
+  .btn-secundario {
+    border: 1px solid #555;
+    color: #fff;
+  }
+
+  .btn-secundario:hover {
+    border-color: #ffc66d;
+    color: #ffc66d;
+  }
+
+  .portada-nota {
+    display: block;
+    margin-top: 20px;
+    color: #777;
+    font-size: 0.75rem;
+  }
+
+  .portada-imagen {
+    position: relative;
+    height: 550px;
+    max-height: 65vh;
+    min-height: 350px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #241633;
+  }
+
+  .portada-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .imagen-etiqueta {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    padding: 10px 15px;
+    background: rgba(16, 16, 16, 0.8);
+    border-left: 3px solid #ffc66d;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+  }
+
+  .portada-pie {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 55px;
+    color: #777;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+  }
+
+  .linea {
+    width: 60px;
+    height: 1px;
+    background: #ffc66d;
+  }
+
+  .portada a:focus-visible {
+    outline: 3px solid #c084fc;
+    outline-offset: 5px;
+  }
+
+  @media (max-width: 800px) {
+    .portada {
+      padding: 60px 6% 30px;
+    }
+
+    .portada-contenido {
+      grid-template-columns: 1fr;
+      gap: 35px;
+    }
+
+    .portada-imagen {
+      height: 450px;
+      max-height: none;
+    }
+
+    .portada-pie {
+      margin-top: 35px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .portada-texto h1 {
+      font-size: 3rem;
+    }
+
+    .portada-imagen {
+      height: 350px;
+      min-height: 0;
+    }
+
+    .portada-botones {
+      flex-direction: column;
+    }
+
+    .btn-principal,
+    .btn-secundario {
+      width: 100%;
+      box-sizing: border-box;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .btn-principal,
+    .btn-secundario {
+      transition: none;
+    }
+  }
+</style>
