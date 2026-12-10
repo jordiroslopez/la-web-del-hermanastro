@@ -1,4 +1,9 @@
+---
+import AgendaConcierto from './AgendaConcierto.astro';
+import { conciertos } from '../data/conciertos';
+---
+
 <section id="conciertos" aria-labelledby="conciertos-titulo">
 	<h2 id="conciertos-titulo">Conciertos</h2>
-	<p>La información sobre conciertos estará disponible próximamente.</p>
+	<AgendaConcierto conciertos={conciertos} />
 </section>
